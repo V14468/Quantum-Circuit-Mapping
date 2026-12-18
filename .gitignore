@@ -1,0 +1,5 @@
+.venv/
+__pychace__/
+.pytest_cache/
+*.pyc
+gitignore_backup/
