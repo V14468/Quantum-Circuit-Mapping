@@ -1,0 +1,5 @@
+qiskit==2.6.3
+networkx==3.7
+numpy==2.5.5
+matplotlib==3.10.6
+pytest==9.2.0
